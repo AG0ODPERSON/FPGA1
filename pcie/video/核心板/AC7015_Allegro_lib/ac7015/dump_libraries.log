@@ -1,0 +1,465 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Dump Library Log                                                 )
+(                                                                     )
+(    Software Version : 16.3p003                                      )
+(    Date/Time        : Tue Feb 27 17:29:51 2018                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+*** file: D:/ac7015/AC7015-2017-11-15.brd ***
+
+
+
+  *** Creating all device files (see create_devices.log) ***
+
+
+  *** Creating padstacks. ***
+
+  OB39_37X9_84 being dumped.
+
+  OB9_84X39_37 being dumped.
+
+  RE35_44X9_85 being dumped.
+
+  RE9_85X35_44 being dumped.
+
+  RE7_87X20_87 being dumped.
+
+  RE9_84X45_28 being dumped.
+
+  RE27_56X9_84 being dumped.
+
+  RE9_84X27_56 being dumped.
+
+  OB78_74X9_84 being dumped.
+
+  OB9_84X78_74 being dumped.
+
+  RE27_56X7_87 being dumped.
+
+  RE7_87X27_56 being dumped.
+
+  RE27_56X9_85 being dumped.
+
+  RE9_84X39_37 being dumped.
+
+  RE140X80D31_5 being dumped.
+
+  RE80X140D31_5 being dumped.
+
+  RE40X79D20X48 being dumped.
+
+  C47_24D47_24N being dumped.
+
+  C26D26N being dumped.
+
+  OB11_03X33_47 being dumped.
+
+  OB33_47X11_03 being dumped.
+
+  OB20X10 being dumped.
+
+  OB10X20 being dumped.
+
+  C67D67N being dumped.
+
+  RE11_02X33_46 being dumped.
+
+  OB14X50 being dumped.
+
+  RE27_56X11_02 being dumped.
+
+  RE11_02X27_56 being dumped.
+
+  OB10X28 being dumped.
+
+  OB28X10 being dumped.
+
+  RE12X30 being dumped.
+
+  RE40X20 being dumped.
+
+  RE40X30 being dumped.
+
+  C209D130 being dumped.
+
+  RE50X30 being dumped.
+
+  OB11_81X39_37 being dumped.
+
+  OB24X80 being dumped.
+
+  RE40X50 being dumped.
+
+  SQ60D37 being dumped.
+
+  RE40X24 being dumped.
+
+  RE16X12 being dumped.
+
+  RE60X50 being dumped.
+
+  RE35X30 being dumped.
+
+  RE25X40 being dumped.
+
+  RE49_21X51_18 being dumped.
+
+  RE31X35 being dumped.
+
+  RE40X80 being dumped.
+
+  RE50X70 being dumped.
+
+  RE60X70 being dumped.
+
+  RE36X50 being dumped.
+
+  RE45X50 being dumped.
+
+  RE28X40 being dumped.
+
+  RE39_37X11_81 being dumped.
+
+  RE11_81X39_37 being dumped.
+
+  RE52X52 being dumped.
+
+  C257_17D137_80 being dumped.
+
+  RE64X50 being dumped.
+
+  C177_17D137_80 being dumped.
+
+  RE43_31X19_68 being dumped.
+
+  RE59_06X35_44 being dumped.
+
+  RE79X20 being dumped.
+
+  C185D138 being dumped.
+
+  RE47_24X70_87 being dumped.
+
+  RE19_69X35_43 being dumped.
+
+  RE15_75X70_87 being dumped.
+
+  RE51_18X78_74 being dumped.
+
+  RE27_56X70_87 being dumped.
+
+  RE63X59 being dumped.
+
+  RE39_37X27_56 being dumped.
+
+  RE63X87 being dumped.
+
+  RE82_68X86_61 being dumped.
+
+  RE78_74X13_78 being dumped.
+
+  RE137_8X78_74 being dumped.
+
+  RE19_69X39_37 being dumped.
+
+  RE98_43X66_93 being dumped.
+
+  RE87X79 being dumped.
+
+  RE94_49X64_96 being dumped.
+
+  RE59X99 being dumped.
+
+  RE99X79 being dumped.
+
+  RE126X59D64X24 being dumped.
+
+  SQ51_18 being dumped.
+
+  SQ66_93 being dumped.
+
+  SQ78_74 being dumped.
+
+  RE11X102 being dumped.
+
+  RE118X20 being dumped.
+
+  RE287_4X104_33 being dumped.
+
+  RE119X40 being dumped.
+
+  OB60X130D36X107 being dumped.
+
+  RE78_74X118_11 being dumped.
+
+  RE158X79 being dumped.
+
+  C130D130N being dumped.
+
+  SQ129_93 being dumped.
+
+  SQ157_48 being dumped.
+
+  SQ127_96 being dumped.
+
+  C34D23_62 being dumped.
+
+  C63D36_22 being dumped.
+
+  RE134X170 being dumped.
+
+  C59D35_43 being dumped.
+
+  RE134X169 being dumped.
+
+  RE276X119 being dumped.
+
+  C67D39_37 being dumped.
+
+  C98D70_87 being dumped.
+
+  FIDUCIAL_40S80 being dumped.
+
+  S59D35_43 being dumped.
+
+  C20 being dumped.
+
+  C22 being dumped.
+
+  C18 being dumped.
+
+  R29_92X50 being dumped.
+
+  C130D90_55 being dumped.
+
+  RE24X60_8 being dumped.
+
+  FIDUCIAL_40S120 being dumped.
+
+  VIA14D8A26 being dumped.
+
+  VIA15D8A26 being dumped.
+
+  VIA16D8A26 being dumped.
+
+  RE40X11_81 being dumped.
+
+  RE11_81X40 being dumped.
+
+  SMD_REC0R23X0R8 being dumped.
+
+  SMD_REC0R5X0R26 being dumped.
+
+  SMD_REC0R25X0R6 being dumped.
+
+  RE60X39_37 being dumped.
+
+  SMD_REC2R4X1R65 being dumped.
+
+  RE11 being dumped.
+
+  S197D118_11 being dumped.
+
+  VIA19D12A30 being dumped.
+
+  SQ20 being dumped.
+
+  VIA24D12A27 being dumped.
+
+  SQ30 being dumped.
+
+  SQ35 being dumped.
+
+  SQ80 being dumped.
+
+  SQ36 being dumped.
+
+  SQ38 being dumped.
+
+  SHAPE149_6X64_96 being dumped.
+
+  SQ97 being dumped.
+
+  OB140X55_12 being dumped.
+
+  C31_5D31_5N being dumped.
+
+  SQ100 being dumped.
+
+  SQ130 being dumped.
+
+  SQ124 being dumped.
+
+  C12_6 being dumped.
+
+  C11_82D11_82 being dumped.
+
+  C33_62D23_62 being dumped.
+
+  RE20_4X56_4 being dumped.
+
+  C35_62D23_62 being dumped.
+
+  C60D40 being dumped.
+
+  C35D20 being dumped.
+
+  RE20_4X57_4 being dumped.
+
+  C63D41 being dumped.
+
+  C60D35 being dumped.
+
+  C39_37D23_62 being dumped.
+
+  C60D37 being dumped.
+
+  C59_06D35_43 being dumped.
+
+  C70_87D51_18 being dumped.
+
+  C73D48 being dumped.
+
+  C48D28 being dumped.
+
+  C92D67 being dumped.
+
+  C70_87D39_37 being dumped.
+
+  THC1R30D0R80 being dumped.
+
+  O11_03X33_47 being dumped.
+
+  C11_81 being dumped.
+
+  S48D28 being dumped.
+
+  C14_17 being dumped.
+
+  O10X35 being dumped.
+
+  O35X10 being dumped.
+
+  THS1R30D0R80 being dumped.
+
+  C17_72 being dumped.
+
+  C15_75 being dumped.
+
+  R20X38 being dumped.
+
+  C19_68 being dumped.
+
+  C19_69 being dumped.
+
+  R72X80 being dumped.
+
+  R27X39 being dumped.
+
+  RE31_5X35_43 being dumped.
+
+  RE8X20 being dumped.
+
+  OB15_75X9_85 being dumped.
+
+  OB9_85X15_75 being dumped.
+
+  RE9_06X27_56 being dumped.
+
+  RE92_5X137_8 being dumped.
+
+
+  *** Creating shape symbols (.dra and .ssm) ***
+
+  1 being dumped.
+
+  2 being dumped.
+
+  shape153_6x68_96 being dumped.
+
+  shape149_6x64_96 being dumped.
+
+
+  *** Creating flash symbols (.dra and .fsm) ***
+
+  tr20x34x12-45 being dumped.
+
+
+  *** Creating package symbols (.dra and .psm) ***
+
+  hdr1x6 being dumped.
+
+  fpad_1 being dumped.
+
+  tcm811terctr being dumped.
+
+  fbga_96 being dumped.
+
+  cdrh6d38np_5r being dumped.
+
+  led_0805 being dumped.
+
+  osc6-5x7 being dumped.
+
+  key735so being dumped.
+
+  miniusbb being dumped.
+
+  vqfn_3_5 being dumped.
+
+  fid_c40m80 being dumped.
+
+  c0402 being dumped.
+
+  c1206 being dumped.
+
+  c0603 being dumped.
+
+  c0805 being dumped.
+
+  l0603 being dumped.
+
+  2p2_1_27mm being dumped.
+
+  r0402 being dumped.
+
+  r0603 being dumped.
+
+  r1206 being dumped.
+
+  mlp8 being dumped.
+
+  osc3_2x2_5 being dumped.
+
+  tlv62130rgt being dumped.
+
+  son10 being dumped.
+
+  vfbga being dumped.
+
+  1000k-f80e-01l being dumped.
+
+  clg485 being dumped.
+
+  qfn-28 being dumped.
+
+  sot-23 being dumped.
+
+  tps51200drcr being dumped.
+
+
+
+*********************** Summary *********************
+ERRORs reported:                           0
+
+Number of padstacks dumped:              177
+Number of package symbols dumped:         30
+Number of shape symbols dumped:            4
+Number of flash symbols dumped:            1
+
+Total number of symbols dumped:           35
+*****************************************************
+

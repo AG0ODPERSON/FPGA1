@@ -1,0 +1,4 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+Time Out
+$finish called at time : 20 us : File "C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/verification/tb/testbench.v" Line 35

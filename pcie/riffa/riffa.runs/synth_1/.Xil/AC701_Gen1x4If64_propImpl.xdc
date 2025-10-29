@@ -1,0 +1,7 @@
+set_property SRC_FILE_INFO {cfile:C:/Users/29508/OneDrive/Desktop/hhh/riffa/riffa.srcs/constrs_1/new/riffa.xdc rfile:../../../riffa.srcs/constrs_1/new/riffa.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:1 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN Y8 [get_ports {PCI_EXP_RXN[0]}]
+set_property src_info {type:XDC file:1 line:2 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN U9 [get_ports PCIE_REFCLK_P]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN AB12 [get_ports PCIE_RESET_N]

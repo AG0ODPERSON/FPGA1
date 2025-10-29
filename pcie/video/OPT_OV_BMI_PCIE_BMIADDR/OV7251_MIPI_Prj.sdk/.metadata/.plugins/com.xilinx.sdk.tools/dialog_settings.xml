@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item value="SOPC_wrapper_hw_platform_0" key="programflash.hwplatform"/>
+	<item value="D:\HIT_PROJECT\QIYuan_Project\OPT_OV_BMI_PCIE_BMIADDR\OV7251_MIPI_Prj.sdk\zynq_fsbl_flash.elf" key="SOPC_wrapper_hw_platform_0-fsblFile"/>
+	<item value="qspi-x1-single" key="SOPC_wrapper_hw_platform_0-flashType"/>
+	<item value="true" key="SOPC_wrapper_hw_platform_0-verifyFlash"/>
+	<item value="D:\HIT_PROJECT\QIYuan_Project\OPT_OV_BMI_PCIE_BMIADDR\OV7251_MIPI_Prj.sdk\FSBL\bootimage\BOOT.bin" key="SOPC_wrapper_hw_platform_0-imgFile"/>
+	<item value="" key="SOPC_wrapper_hw_platform_0-offSet"/>
+	<item value="true" key="SOPC_wrapper_hw_platform_0-blankCheck"/>
+	<item value="Auto Detect" key="SOPC_wrapper_hw_platform_0-device"/>
+	<item value="Local" key="SOPC_wrapper_hw_platform_0-target"/>
+</section>

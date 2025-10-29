@@ -1,0 +1,794 @@
+("interconn.iml" 
+ (Trace 
+  (STL_0S_1R_280 
+   (IDL ".subckt STL_0S_1R_280 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Conductor Width=700 botDist=0.00207264
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 0.00207264 0.0001778 0.00210312 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaag03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_280 ( Length=length N=1 )
+.C 0
++ 2.462500e-011 
+.L 0
++ 9.430800e-007 
+.G 0
++ 0.000000e+000 
+.R 0
++ 3.096600e+000 
+.C INF
++ 2.462500e-011 
+.L INF
++ 9.430800e-007 
+.Td INF
++ 4.819100e-009 
+.Yc INF
++ 5.109900e-003 
+.Zc INF
++ 1.957000e+002 
+
+.endrlgc RLGCSTL_0S_1R_280
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  4.819100e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.109900e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.957000e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.965000e-001 
+.ends STL_0S_1R_280
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_280
+FREQUENCY=0
+CMATRIX
+ 2.462500e-011
+LMATRIX
+ 9.430800e-007
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 3.096600e+000
+FREQUENCY=INF
+CMATRIX
+ 2.462500e-011
+LMATRIX
+ 9.430800e-007
+END RLGC
+" ) 
+   (Frequency 0 ) ) 
+  (STL_0S_1R_281 
+   (IDL ".subckt STL_0S_1R_281 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Conductor Width=500 topDist=0.00043688 botDist=0.00160528
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 0.00160528 0.000127 0.00163576 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaah03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_281 ( Length=length N=1 )
+.C 0
++ 2.899800e-011 
+.L 0
++ 1.003400e-006 
+.G 0
++ 0.000000e+000 
+.R 0
++ 4.335200e+000 
+.C INF
++ 2.899800e-011 
+.L INF
++ 1.003400e-006 
+.Td INF
++ 5.394100e-009 
+.Yc INF
++ 5.375800e-003 
+.Zc INF
++ 1.860200e+002 
+
+.endrlgc RLGCSTL_0S_1R_281
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  5.394100e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.375800e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.860200e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.881500e-001 
+.ends STL_0S_1R_281
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_281
+FREQUENCY=0
+CMATRIX
+ 2.899800e-011
+LMATRIX
+ 1.003400e-006
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 4.335200e+000
+FREQUENCY=INF
+CMATRIX
+ 2.899800e-011
+LMATRIX
+ 1.003400e-006
+END RLGC
+" ) 
+   (Frequency 0 ) ) 
+  (STL_0S_1R_282 
+   (IDL ".subckt STL_0S_1R_282 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Conductor Width=500 topDist=0.00067056 botDist=0.0013716
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 0.0013716 0.000127 0.00140208 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaai03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_282 ( Length=length N=1 )
+.C 0
++ 2.955500e-011 
+.L 0
++ 1.005400e-006 
+.G 0
++ 0.000000e+000 
+.R 0
++ 4.335200e+000 
+.C INF
++ 2.955500e-011 
+.L INF
++ 1.005400e-006 
+.Td INF
++ 5.451100e-009 
+.Yc INF
++ 5.421800e-003 
+.Zc INF
++ 1.844400e+002 
+
+.endrlgc RLGCSTL_0S_1R_282
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  5.451100e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.421800e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.844400e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.867300e-001 
+.ends STL_0S_1R_282
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_282
+FREQUENCY=0
+CMATRIX
+ 2.955500e-011
+LMATRIX
+ 1.005400e-006
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 4.335200e+000
+FREQUENCY=INF
+CMATRIX
+ 2.955500e-011
+LMATRIX
+ 1.005400e-006
+END RLGC
+" ) 
+   (Frequency 0 ) ) 
+  (STL_0S_1R_283 
+   (IDL ".subckt STL_0S_1R_283 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Conductor Width=800 botDist=0.00207264
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 0.00207264 0.0002032 0.00210312 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaaj03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_283 ( Length=length N=1 )
+.C 0
++ 2.511900e-011 
+.L 0
++ 9.209200e-007 
+.G 0
++ 0.000000e+000 
+.R 0
++ 2.709500e+000 
+.C INF
++ 2.511900e-011 
+.L INF
++ 9.209200e-007 
+.Td INF
++ 4.809600e-009 
+.Yc INF
++ 5.222600e-003 
+.Zc INF
++ 1.914700e+002 
+
+.endrlgc RLGCSTL_0S_1R_283
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  4.809600e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.222600e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.914700e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.929400e-001 
+.ends STL_0S_1R_283
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_283
+FREQUENCY=0
+CMATRIX
+ 2.511900e-011
+LMATRIX
+ 9.209200e-007
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 2.709500e+000
+FREQUENCY=INF
+CMATRIX
+ 2.511900e-011
+LMATRIX
+ 9.209200e-007
+END RLGC
+" ) 
+   (Frequency 0 ) ) 
+  (STL_0S_1R_284 
+   (IDL ".subckt STL_0S_1R_284 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Conductor Width=950 topDist=0.00207264
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 -3.048e-005 0.0002413 0 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaak03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_284 ( Length=length N=1 )
+.C 0
++ 2.562800e-011 
+.L 0
++ 8.922600e-007 
+.G 0
++ 0.000000e+000 
+.R 0
++ 2.281700e+000 
+.C INF
++ 2.562800e-011 
+.L INF
++ 8.922600e-007 
+.Td INF
++ 4.781900e-009 
+.Yc INF
++ 5.359300e-003 
+.Zc INF
++ 1.865900e+002 
+
+.endrlgc RLGCSTL_0S_1R_284
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  4.781900e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.359300e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.865900e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.886600e-001 
+.ends STL_0S_1R_284
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_284
+FREQUENCY=0
+CMATRIX
+ 2.562800e-011
+LMATRIX
+ 8.922600e-007
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 2.281700e+000
+FREQUENCY=INF
+CMATRIX
+ 2.562800e-011
+LMATRIX
+ 8.922600e-007
+END RLGC
+" ) 
+   (Frequency 0 ) ) 
+  (STL_0S_1R_285 
+   (IDL ".subckt STL_0S_1R_285 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Conductor Width=550 topDist=0.00160528 botDist=0.00043688
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 0.00043688 0.0001397 0.00046736 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaal03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_285 ( Length=length N=1 )
+.C 0
++ 2.924700e-011 
+.L 0
++ 9.887600e-007 
+.G 0
++ 0.000000e+000 
+.R 0
++ 3.941100e+000 
+.C INF
++ 2.924700e-011 
+.L INF
++ 9.887600e-007 
+.Td INF
++ 5.377600e-009 
+.Yc INF
++ 5.438700e-003 
+.Zc INF
++ 1.838700e+002 
+
+.endrlgc RLGCSTL_0S_1R_285
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  5.377600e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.438700e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.838700e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.862000e-001 
+.ends STL_0S_1R_285
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_285
+FREQUENCY=0
+CMATRIX
+ 2.924700e-011
+LMATRIX
+ 9.887600e-007
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 3.941100e+000
+FREQUENCY=INF
+CMATRIX
+ 2.924700e-011
+LMATRIX
+ 9.887600e-007
+END RLGC
+" ) 
+   (Frequency 0 ) ) 
+  (STL_0S_1R_286 
+   (IDL ".subckt STL_0S_1R_286 
++X1 0
++X2 0
+*MeshSize = 0.00127
+*CutoffFrequency = 0
+*Trapezoidal_Angle_in_Degree = 90.000000
+*EMIinfo Type NoGroundPlane
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Conductor Width=550 topDist=0.0013716 botDist=0.00067056
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+*EMIinfo Dielectric Eps=4.5 Thick=3.048e-005
+*EMIinfo Dielectric Eps=4.5 Thick=0.0002032
+
+.layerstack Layerstack1
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
++dielectric( 3.048e-005 4.5 0.035 )
++dielectric( 0.0002032 4.5 0.035 )
+.crosssection
++rectangle ( 5.959e+007 0 0.00067056 0.0001397 0.00070104 )
++Length=length
+*FieldSolver: bem2d 0 C:/Users/tsing.xu/AppData/Local/Temp/#Taaaaam03288.in 0.00127 
+.rlgc RLGCSTL_0S_1R_286 ( Length=length N=1 )
+.C 0
++ 2.981300e-011 
+.L 0
++ 9.907900e-007 
+.G 0
++ 0.000000e+000 
+.R 0
++ 3.941100e+000 
+.C INF
++ 2.981300e-011 
+.L INF
++ 9.907900e-007 
+.Td INF
++ 5.434900e-009 
+.Yc INF
++ 5.485400e-003 
+.Zc INF
++ 1.823000e+002 
+
+.endrlgc RLGCSTL_0S_1R_286
+
+**The Characteristic Modal Delay, Admittance and
+**Impedance Matrices of these Transmission Lines:
+
+*Delay Matrix.
+*Td 0 (n=1)
+*  5.434900e-009 
+
+*Admittance Matrix.
+*Y 0 (n=1)
+* 5.485400e-003 
+
+*Impedance Matrix.
+*Z 0 (n=1)
+*  1.823000e+002 
+
+
+**The Near-End Crosstalk Coefficent of these Transmission
+**Lines based on Near-End Resistance=50 ohm assumption:
+
+*Near-End Crosstalk Coefficent Matrix, Z0*Inv(R+Z0).
+*  0 (n=1)
+*  7.847600e-001 
+.ends STL_0S_1R_286
+" ) 
+   (KSPICE "DATAPOINTS RLGC STL_0S_1R_286
+FREQUENCY=0
+CMATRIX
+ 2.981300e-011
+LMATRIX
+ 9.907900e-007
+GMATRIX
+ 0.000000e+000
+RMATRIX
+ 3.941100e+000
+FREQUENCY=INF
+CMATRIX
+ 2.981300e-011
+LMATRIX
+ 9.907900e-007
+END RLGC
+" ) 
+   (Frequency 0 ) ) ) 
+ (LibraryVersion 136.2 ) ) 

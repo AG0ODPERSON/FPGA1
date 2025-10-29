@@ -1,0 +1,10 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_define.v,1761701551,verilog,,,,,,,,,,,,
+C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_mst.v,1761724051,verilog,,C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_slv.v,C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_define.v,EASYAXI_MST,,,,,,,,
+C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_slv.v,1761724063,verilog,,C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_top.v,C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_define.v,EASYAXI_SLV,,,,,,,,
+C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_top.v,1761724071,verilog,,C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/verification/tb/testbench.v,C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/rtl/easyaxi_define.v,EASYAXI_TOP,,,,,,,,
+C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/S01E03/verification/tb/testbench.v,1761724192,verilog,,,,TESTBENCH,,,,,,,,
+C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/axi4/axi4.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,

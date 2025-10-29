@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Oct 29 15:47:57 2025
+# Process ID: 49428
+# Current directory: C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/axi4/axi4.runs/synth_1
+# Command line: vivado.exe -log EASYAXI_TOP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source EASYAXI_TOP.tcl
+# Log file: C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/axi4/axi4.runs/synth_1/EASYAXI_TOP.vds
+# Journal file: C:/Users/29508/OneDrive/Desktop/hhh/EasyAXI/axi4/axi4.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source EASYAXI_TOP.tcl -notrace

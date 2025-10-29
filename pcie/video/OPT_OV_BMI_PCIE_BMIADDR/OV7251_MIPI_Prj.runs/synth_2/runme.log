@@ -1,0 +1,67 @@
+
+*** Running vivado
+    with args -log SOPC_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source SOPC_wrapper.tcl
+
+
+****** Vivado v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source SOPC_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Program/Xilinx/Vivado/2018.3/data/ip'.
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'SOPC.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+SOPC_mipi_csi2_rx_subsyst_0_0
+
+add_files: Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 500.352 ; gain = 149.586
+Command: synth_design -top SOPC_wrapper -part xc7z015clg485-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z015'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z015'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 40984 
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/54bd/hdl/xdma_v4_1_vl_rfs.sv:43944]
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/54bd/hdl/xdma_v4_1_vl_rfs.sv:43945]
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ip/SOPC_xdma_0_0/xdma_v4_1/hdl/verilog/SOPC_xdma_0_0_core_top.sv:309]
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ip/SOPC_xdma_0_0/xdma_v4_1/hdl/verilog/SOPC_xdma_0_0_core_top.sv:310]
+WARNING: [Synth 8-2611] redeclaration of ansi port enb is not allowed [D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:37]
+WARNING: [Synth 8-2611] redeclaration of ansi port addrb is not allowed [D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:38]
+WARNING: [Synth 8-2611] redeclaration of ansi port BMI088_OUTPUT is not allowed [D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:39]
+WARNING: [Synth 8-2611] redeclaration of ansi port clk_axi is not allowed [D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:45]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_ppm_fifo with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:3285]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4451]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4452]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4453]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4454]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4455]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4456]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4457]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4458]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_tx_rst_logic with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:8966]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_rst_logic with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:9480]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_tx_support_rst_logic with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:10211]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_support_rst_logic with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:10586]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_data_lane with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:12462]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_data_lane with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:12463]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22907]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22908]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22909]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [d:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22943]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 705.480 ; gain = 205.129
+---------------------------------------------------------------------------------
+Fatal Error. License Check failed for secure IP for feature 'mipi_csi2_rx_ctrl@2017.10'. Exiting Synthesis.
+License Check diagnostics : 
+, 
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:02:15 ; elapsed = 00:02:26 . Memory (MB): peak = 1239.684 ; gain = 739.332
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+INFO: [Common 17-83] Releasing license: Synthesis
+5 Infos, 28 Warnings, 0 Critical Warnings and 1 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 25 22:53:10 2025...

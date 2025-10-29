@@ -1,0 +1,8 @@
+19:54:04 **** Incremental Build of configuration Debug for project ov7251new ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for 'main-build'.
+
+19:54:04 Build Finished (took 174ms)
+

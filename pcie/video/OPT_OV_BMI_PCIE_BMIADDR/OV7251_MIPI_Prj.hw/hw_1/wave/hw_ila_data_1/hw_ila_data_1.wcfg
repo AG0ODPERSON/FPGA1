@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/HIT_PROJECT/QIYuan_Project/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wdb" id="1">
+         <top_modules>
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="7816fs"></ZoomEndTime>
+      <Cursor1Time time="2047000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="460"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="8" />
+   <wvobject fp_name="SOPC_i/axi_bram_ctrl_0_bram_addr_a" type="array">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/axi_bram_ctrl_0_bram_addr_a[4:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_bram_ctrl_0_bram_addr_a[4:0]</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/axi_bram_ctrl_0_bram_en_a" type="logic">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/axi_bram_ctrl_0_bram_en_a</obj_property>
+      <obj_property name="ObjectShortName">axi_bram_ctrl_0_bram_en_a</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/BMI088_SPI_CTRL_0_BMI088_OUTPUT" type="array">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/BMI088_SPI_CTRL_0_BMI088_OUTPUT[15:0]</obj_property>
+      <obj_property name="ObjectShortName">BMI088_SPI_CTRL_0_BMI088_OUTPUT[15:0]</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/BMI088_SPI_CTRL_0_CSB_ACCEL" type="logic">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/BMI088_SPI_CTRL_0_CSB_ACCEL</obj_property>
+      <obj_property name="ObjectShortName">BMI088_SPI_CTRL_0_CSB_ACCEL</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/BMI088_SPI_CTRL_0_CSB_GYRO" type="logic">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/BMI088_SPI_CTRL_0_CSB_GYRO</obj_property>
+      <obj_property name="ObjectShortName">BMI088_SPI_CTRL_0_CSB_GYRO</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/BMI088_SPI_CTRL_0_SCLK" type="logic">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/BMI088_SPI_CTRL_0_SCLK</obj_property>
+      <obj_property name="ObjectShortName">BMI088_SPI_CTRL_0_SCLK</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/BMI088_SPI_CTRL_0_SDO" type="logic">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/BMI088_SPI_CTRL_0_SDO</obj_property>
+      <obj_property name="ObjectShortName">BMI088_SPI_CTRL_0_SDO</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="SOPC_i/SDI_0_1" type="logic">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">SOPC_i/SDI_0_1</obj_property>
+      <obj_property name="ObjectShortName">SDI_0_1</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+</wave_config>

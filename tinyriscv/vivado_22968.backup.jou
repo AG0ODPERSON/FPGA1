@@ -1,0 +1,124 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Thu Oct 23 09:46:06 2025
+# Process ID: 22968
+# Current directory: C:/Users/29508/OneDrive/Desktop/tinyriscv
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent12284 C:\Users\29508\OneDrive\Desktop\tinyriscv\tinyriscv.xpr
+# Log file: C:/Users/29508/OneDrive/Desktop/tinyriscv/vivado.log
+# Journal file: C:/Users/29508/OneDrive/Desktop/tinyriscv\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.xpr
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tinyriscv_soc_top [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 28
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 28
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 28
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 28
+wait_on_run synth_1
+launch_runs impl_1 -jobs 28
+wait_on_run impl_1
+open_run synth_1 -name synth_1
+report_utilization -name utilization_1
+open_run impl_1
+report_utilization -name utilization_1
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+wait_on_run impl_1
+current_design synth_1
+place_ports {gpio[1]} G22
+place_ports {gpio[0]} M22
+set_property IOSTANDARD LVCMOS33 [get_ports [list {gpio[1]} {gpio[0]}]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list clk]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list halted_ind]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list jtag_TCK]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list jtag_TDI]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list jtag_TDO]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list jtag_TMS]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list over]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list rst]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list spi_clk]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list spi_miso]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list spi_mosi]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list spi_ss]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list succ]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list uart_debug_pin]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list uart_rx_pin]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list uart_tx_pin]]
+place_ports clk Y18
+place_ports halted_ind N22
+file mkdir C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1
+file mkdir C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1/new
+close [ open C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1/new/tinyriscv.xdc w ]
+add_files -fileset constrs_1 C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1/new/tinyriscv.xdc
+refresh_design
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+wait_on_run impl_1
+close_design
+close_design
+open_run impl_1
+open_hw
+connect_hw_server
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/impl_1/tinyriscv_soc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/impl_1/tinyriscv_soc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/impl_1/tinyriscv_soc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+close_hw
+close_design
+reset_run synth_1
+launch_runs synth_1 -jobs 28
+wait_on_run synth_1
+launch_runs impl_1 -jobs 28
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+wait_on_run impl_1
+open_hw
+connect_hw_server
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/impl_1/tinyriscv_soc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/impl_1/tinyriscv_soc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/impl_1/tinyriscv_soc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+close_hw

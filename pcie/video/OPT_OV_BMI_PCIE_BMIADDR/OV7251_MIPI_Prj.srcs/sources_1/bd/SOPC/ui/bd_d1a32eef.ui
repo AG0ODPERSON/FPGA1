@@ -1,0 +1,75 @@
+{
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 6.8.11  2018-08-07 bk=1.4403 VDI=40 GEI=35 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -y 190 -defaultsOSRD
+preplace port CSB_GYRO -pg 1 -y 310 -defaultsOSRD
+preplace port SCLK -pg 1 -y 270 -defaultsOSRD
+preplace port UART -pg 1 -y 230 -defaultsOSRD
+preplace port PCIe_Rst_n -pg 1 -y 720 -defaultsOSRD
+preplace port MIPI_PHY -pg 1 -y 290 -defaultsOSRD
+preplace port SDO -pg 1 -y 330 -defaultsOSRD
+preplace port PCIe -pg 1 -y 610 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -y 210 -defaultsOSRD
+preplace port PCIe_Ref -pg 1 -y 650 -defaultsOSRD
+preplace port clk -pg 1 -y 810 -defaultsOSRD
+preplace port CSB_ACCEL -pg 1 -y 290 -defaultsOSRD
+preplace port SDI -pg 1 -y 790 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 6 -y 480 -defaultsOSRD
+preplace inst axi_vdma_0 -pg 1 -lvl 5 -y 280 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 6 -y 230 -defaultsOSRD
+preplace inst mipi_csi2_rx_subsyst_0 -pg 1 -lvl 3 -y 300 -defaultsOSRD
+preplace inst axis_subset_converter_0 -pg 1 -lvl 4 -y 290 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 9 -y 470 -defaultsOSRD
+preplace inst xdma_0 -pg 1 -lvl 5 -y 660 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 5 -y 90 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 2 -y 150 -defaultsOSRD
+preplace inst BMI088_SPI_CTRL_0 -pg 1 -lvl 8 -y 390 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 7 -y 510 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -y 540 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 4 -y 650 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 7 -y 250 -defaultsOSRD
+preplace netloc smartconnect_0_M01_AXI 1 6 1 N
+preplace netloc processing_system7_0_DDR 1 7 3 NJ 190 NJ 190 NJ
+preplace netloc axi_bram_ctrl_0_bram_clk_a 1 7 1 2560
+preplace netloc axi_bram_ctrl_0_bram_addr_a 1 7 2 2600 530 NJ
+preplace netloc axis_subset_converter_0_M_AXIS 1 4 1 1330
+preplace netloc processing_system7_0_UART_1 1 7 3 NJ 230 NJ 230 NJ
+preplace netloc clk_0_1 1 0 9 NJ 810 NJ 810 NJ 810 NJ 810 NJ 810 NJ 810 NJ 810 2570 500 2940J
+preplace netloc BMI088_SPI_CTRL_0_CSB_GYRO 1 8 2 2950 310 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 7 370 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 2520
+preplace netloc axi_vdma_0_M_AXI_MM2S 1 5 1 N
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 7 380 310 710 420 990 380 1360 420 1740 400 NJ 400 2550J
+preplace netloc axi_smc_M00_AXI 1 6 1 N
+preplace netloc xdma_0_axi_aclk 1 5 2 1750 560 2050
+preplace netloc BMI088_SPI_CTRL_0_SCLK 1 8 2 2960 270 NJ
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 8 30 440 NJ 440 NJ 440 NJ 440 NJ 440 1760J 390 NJ 390 2520
+preplace netloc mipi_phy_if_0_1 1 0 3 NJ 290 NJ 290 680J
+preplace netloc sys_rst_n_0_1 1 0 5 NJ 720 NJ 720 NJ 720 NJ 720 1340J
+preplace netloc ps7_0_axi_periph_M01_AXI 1 2 3 NJ 160 NJ 160 1340
+preplace netloc smartconnect_0_M00_AXI 1 6 1 2040
+preplace netloc xdma_0_axi_aresetn 1 5 2 1760 570 2060J
+preplace netloc BMI088_SPI_CTRL_0_SDO 1 8 2 2970 330 NJ
+preplace netloc util_ds_buf_0_IBUF_OUT 1 4 1 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 7 3 NJ 210 NJ 210 NJ
+preplace netloc CLK_IN_D_0_1 1 0 4 NJ 650 NJ 650 NJ 650 NJ
+preplace netloc SDI_0_1 1 0 9 NJ 790 NJ 790 NJ 790 NJ 790 NJ 790 NJ 790 NJ 790 2580 510 2980J
+preplace netloc xdma_0_M_AXI 1 5 1 1730
+preplace netloc BMI088_SPI_CTRL_0_BMI088_OUTPUT 1 7 2 2540 540 2920
+preplace netloc mipi_csi2_rx_subsyst_0_video_out 1 3 1 N
+preplace netloc xdma_0_pcie_mgt 1 5 5 NJ 610 NJ 610 NJ 610 NJ 610 NJ
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 20 280 370 300 700 180 980 370 1350 410 1730 320 2060 370 2540
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 1 690
+preplace netloc axi_vdma_0_M_AXI_S2MM 1 5 1 1720
+preplace netloc axi_bram_ctrl_0_bram_en_a 1 7 2 2590 520 2990J
+preplace netloc processing_system7_0_FCLK_CLK1 1 2 6 720 430 NJ 430 NJ 430 1750J 380 NJ 380 2530
+preplace netloc BMI088_SPI_CTRL_0_CSB_ACCEL 1 8 2 2930 290 NJ
+levelinfo -pg 1 0 200 530 850 1150 1550 1900 2290 2760 3080 3190 -top 0 -bot 830
+"
+}
+{
+   "da_axi4_cnt":"6",
+   "da_board_cnt":"5",
+   "da_clkrst_cnt":"48",
+   "da_ps7_cnt":"1"
+}

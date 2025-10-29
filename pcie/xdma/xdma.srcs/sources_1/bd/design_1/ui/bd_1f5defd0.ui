@@ -1,0 +1,32 @@
+{
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 6.8.11  2018-08-07 bk=1.4403 VDI=40 GEI=35 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -y 60 -defaultsOSRD
+preplace port diff_clock_rtl_0 -pg 1 -y 300 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -y 80 -defaultsOSRD
+preplace port pcie_7x_mgt_rtl_0 -pg 1 -y 210 -defaultsOSRD
+preplace port reset_rtl_0 -pg 1 -y 370 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 3 -y 310 -defaultsOSRD
+preplace inst xdma_0 -pg 1 -lvl 2 -y 360 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 1 -y 300 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -y 110 -defaultsOSRD
+preplace netloc processing_system7_0_DDR 1 2 2 NJ 60 NJ
+preplace netloc axi_smc_M00_AXI 1 1 3 320 220 NJ 220 1090
+preplace netloc xdma_0_axi_aclk 1 1 2 330 230 800
+preplace netloc diff_clock_rtl_0_1 1 0 1 NJ
+preplace netloc xdma_0_axi_aresetn 1 2 1 810
+preplace netloc util_ds_buf_0_IBUF_OUT 1 1 1 320
+preplace netloc processing_system7_0_FIXED_IO 1 2 2 NJ 80 NJ
+preplace netloc xdma_0_M_AXI 1 2 1 N
+preplace netloc reset_rtl_0_1 1 0 2 NJ 370 NJ
+preplace netloc xdma_0_pcie_mgt 1 2 2 790J 210 NJ
+levelinfo -pg 1 0 170 560 950 1110 -top 0 -bot 490
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_board_cnt":"6",
+   "da_clkrst_cnt":"1",
+   "da_ps7_cnt":"1"
+}

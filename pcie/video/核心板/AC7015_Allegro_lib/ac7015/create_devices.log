@@ -1,0 +1,89 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Create_devices LOG file                                          )
+(                                                                     )
+(    Drawing          : AC7015-2017-11-15.brd                         )
+(    Software Version : 16.3p003                                      )
+(    Date/Time        : Tue Feb 27 17:29:52 2018                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+Device file 'D:/ac7015/resistor_r1206_0.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_100nf.txt': written successfully.
+Device file 'D:/ac7015/fbhi-z_l0603_blm18sg121tn1.txt': written successfully.
+Device file 'D:/ac7015/mt41j256m16_1_fbga_96_h5tq4g63a.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_1nf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0805_10uf16v.txt': written successfully.
+Device file 'D:/ac7015/osc_7050_nc_osc6-5x7_sit9102-12.txt': written successfully.
+Device file 'D:/ac7015/inductor_cdrh6d38np_5r_33uh60.txt': written successfully.
+Device file 'D:/ac7015/mpz1608_l0603_600ohm100mhz.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_1001.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_249k1.txt': written successfully.
+Device file 'D:/ac7015/r_r0402_47k.txt': written successfully.
+Device file 'D:/ac7015/xc7z015clg485_clg485_s1s2s3.txt': written successfully.
+Device file 'D:/ac7015/tps74801drcr_1_son10_tps74801dr.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_402k.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_499k1.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_806k.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_20k1.txt': written successfully.
+Device file 'D:/ac7015/c_1_c0603_47uf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_nc.txt': written successfully.
+Device file 'D:/ac7015/swdip-2_2p2_1_27mm_swdip-2.txt': written successfully.
+Device file 'D:/ac7015/tps54620_0_vqfn_3_5_tps54620.txt': written successfully.
+Device file 'D:/ac7015/mtfc4gacaaam-1m_2_vfbga_mtfc4ga.txt': written successfully.
+Device file 'D:/ac7015/inductor_l0603_blm18sg121tn1.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_8061.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_187k1.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_562k1.txt': written successfully.
+Device file 'D:/ac7015/spx3819m5-2-5_sot-23_spx3819m5-.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0603_0.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0603_nc.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_1k.txt': written successfully.
+Device file 'D:/ac7015/ln211wp_led_0805_psled.txt': written successfully.
+Device file 'D:/ac7015/ln211wp_led_0805_plled.txt': written successfully.
+Device file 'D:/ac7015/ln211wp_led_0805_done.txt': written successfully.
+Device file 'D:/ac7015/ln211wp_led_0805_pwr.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_4021.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_1uf.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_20k.txt': written successfully.
+Device file 'D:/ac7015/cp2102_2_qfn-28_cp2102-gm.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0805_10uf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c1206_47uf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_001uf.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_10k1.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_100k.txt': written successfully.
+Device file 'D:/ac7015/tps51200drcr_0_tps51200drcr_tps.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0805_10uf16v__1.txt': written successfully.
+Device file 'D:/ac7015/sens59025-spst_2_key735so_porr.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_33r.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_1k1.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_801.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_470r.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_13k1.txt': written successfully.
+Device file 'D:/ac7015/osc_osc3_2x2_5_33333333mhz.txt': written successfully.
+Device file 'D:/ac7015/tcm811terctr_0_tcm811terctr_tcm.txt': written successfully.
+Device file 'D:/ac7015/osc_osc3_2x2_5_50mhz.txt': written successfully.
+Device file 'D:/ac7015/w25q256fv_4_mlp8_w25q256fvei.txt': written successfully.
+Device file 'D:/ac7015/testpoint_fpad_1_testpoint.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_330.txt': written successfully.
+Device file 'D:/ac7015/usb_b_3_miniusbb_mini_usb.txt': written successfully.
+Device file 'D:/ac7015/con40x2_0_1_1000k-f80e-01l_con4.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_470nf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_47nf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_10nf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c1206_100uf.txt': written successfully.
+Device file 'D:/ac7015/con6_hdr1x6_con6.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_47k.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_220.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_2401.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_15k1.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_18k1.txt': written successfully.
+Device file 'D:/ac7015/tlv62130rgt_5_tlv62130rgt_tlv62.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_33nf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0805_22uf.txt': written successfully.
+Device file 'D:/ac7015/inductor_cdrh6d38np_5r_22uh50.txt': written successfully.
+Device file 'D:/ac7015/resistor_r0402_10k.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0402_01uf.txt': written successfully.
+Device file 'D:/ac7015/capnp_c0603_47uf.txt': written successfully.

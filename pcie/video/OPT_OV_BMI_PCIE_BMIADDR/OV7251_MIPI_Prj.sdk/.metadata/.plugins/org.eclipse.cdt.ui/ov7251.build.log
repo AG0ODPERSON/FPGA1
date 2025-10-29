@@ -1,0 +1,15 @@
+15:07:43 **** Auto Build of configuration Debug for project ov7251 ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/OPT4001.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/OPT4001.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../ov7251_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/OPT4001.d" -MT"src/OPT4001.o" -o "src/OPT4001.o" "../src/OPT4001.c"
+../src/OPT4001.c:3:10: fatal error: xil_printf.h: No such file or directory
+ #include "xil_printf.h"
+          ^~~~~~~~~~~~~~
+compilation terminated.
+make: *** [src/subdir.mk:41: src/OPT4001.o] Error 1
+
+15:07:43 Build Finished (took 217ms)
+

@@ -1,0 +1,53 @@
+\t (00:00:01) allegro 16.3 p006 (v16-3-85F) i86
+\t (00:00:01) 
+
+   (00:00:01) 
+   (00:00:01) [allegro]
+   (00:00:01)  ^
+   (00:00:01) SYNTAX ERROR found at line 1 column 2 of file ./allegro.ini
+   (00:00:01) *Error* lineread/read: syntax error encountered in input
+   (00:00:01) *Error* load: error while loading file - "./allegro.ini"
+   (00:00:01) Loading axlcore.cxt 
+   (00:00:01) function DstAllegroSelectPin redefined
+   (00:00:01) function DstAllegroSelectComponent redefined
+   (00:00:01) function DstAllegroSelectNet redefined
+   (00:00:01) function DstOutputFilms redefined
+   (00:00:01) function DstAllegroTriggerCallBack redefined
+   (00:00:01) function DstReadCAM350CommunicationFile redefined
+   (00:00:01) function DstAllegroSetLayerVis redefined
+   (00:00:01) function DstAllegroSetOptions redefined
+   (00:00:01) function DstCheckAllegroSelection redefined
+   (00:00:01) function DstCheckAllegroSelectionAndView redefined
+   (00:00:01) function DstCheckCAM350Action redefined
+   (00:00:01) function DstCAM350TimerCallBack redefined
+   (00:00:01) function DstSetCallBacks redefined
+   (00:00:01) function DstRemoveCallBacks redefined
+   (00:00:01) function DstSetCAM350MenuItemInAllegro redefined
+   (00:00:01) function DstUpdateCAM350CommunicationFile redefined
+   (00:00:01) function DstInitCAM350CommunicationFile redefined
+   (00:00:01) function DstCAM350 redefined
+   (00:00:01) function DstStop redefined
+   (00:00:01) function DstOn redefined
+   (00:00:01) function DstOff redefined
+   (00:00:01) function TXH_WritePkg redefined
+\t (00:00:03) Opening existing drawing...
+   (00:00:03) Loading signal.cxt 
+\d (00:00:04) Database opened: D:/ac7015/AC7015-2017-11-15.brd
+\i (00:00:04) trapsize 4816
+\i (00:00:04) trapsize 4661
+\i (00:00:04) trapsize 4597
+\i (00:00:04) trapsize 4913
+\i (00:00:04) trapsize 4913
+\i (00:00:05) strokefile allegro 
+\t (00:00:05) Strokes now enabled in Allegro 16.3 base release
+\i (00:00:05) placementedit 
+\i (00:00:08) dlib 
+\i (00:00:09) setwindow form.dlib
+\i (00:00:09) FORM dlib execute  
+\t (00:00:09) Starting Cadence export libraries...
+\i (00:01:12) FORM dlib cancel  
+\i (00:01:12) setwindow pcb
+\i (00:01:12) placementedit 
+\i (00:01:12) exit 
+\f (00:01:12) Do you want to save the changes you made to AC7015-2017-11-15.brd?
+\i (00:01:13) fillin no 

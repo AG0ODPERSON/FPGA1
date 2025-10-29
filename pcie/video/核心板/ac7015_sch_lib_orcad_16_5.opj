@@ -1,0 +1,65 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.400000")
+  (Folder "Design Resources"
+    (Folder "Library")
+    ("Allegro Netlist Directory" "allegro")
+    (File ".\ac7015_sch_lib_orcad_16_5.olb"
+      (Type "Schematic Library"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify))
+  (Folder "Layout")
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\ac7015_sch_lib_orcad_16_5.olb")
+      (Select "Design Resources" ".\ac7015_sch_lib_orcad_16_5.olb"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 859"))
+      (Tab 0))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1802 28 881"))
+      (Path "D:\A_MESS\PROJECT\PCIE\ºËÐÄ°å\AC7015_SCH_LIB_ORCAD_16_5.OLB")
+      (Package "CAP")
+      (PartType "1"))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 5 1802 28 881"))
+      (Path "D:\A_MESS\PROJECT\PCIE\ºËÐÄ°å\AC7015_SCH_LIB_ORCAD_16_5.OLB")
+      (Package "XC7Z015CLG485")
+      (PartType "1"))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 5 1802 28 881"))
+      (Path "D:\A_MESS\PROJECT\PCIE\ºËÐÄ°å\AC7015_SCH_LIB_ORCAD_16_5.OLB")
+      (Package "TEST POINT")
+      (PartType "1"))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 5 1802 28 881"))
+      (Path "D:\A_MESS\PROJECT\PCIE\ºËÐÄ°å\AC7015_SCH_LIB_ORCAD_16_5.OLB")
+      (Package "TPS51200DRCR")
+      (PartType "1")))
+  (MPSSessionName "SUNSHAN"))

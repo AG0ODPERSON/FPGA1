@@ -1,0 +1,13 @@
+20:28:52 INFO  : Registering command handlers for SDK TCF services
+20:28:53 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\29508\OneDrive\Desktop\hhh\xdma\xdma.sdk\temp_xsdb_launch_script.tcl
+20:28:55 INFO  : XSCT server has started successfully.
+20:28:55 INFO  : Successfully done setting XSCT server connection channel  
+20:28:55 INFO  : Successfully done setting SDK workspace  
+20:28:55 INFO  : Processing command line option -hwspec C:/Users/29508/OneDrive/Desktop/hhh/xdma/xdma.sdk/design_1_wrapper.hdf.
+20:40:03 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\29508\OneDrive\Desktop\hhh\xdma\xdma.sdk\temp_xsdb_launch_script.tcl
+20:40:05 INFO  : XSCT server has started successfully.
+20:40:05 INFO  : Successfully done setting XSCT server connection channel  
+20:40:07 INFO  : Successfully done setting SDK workspace  
+20:40:08 INFO  : Registering command handlers for SDK TCF services
+20:40:09 INFO  : Processing command line option -hwspec C:/Users/29508/OneDrive/Desktop/hhh/xdma/xdma.sdk/design_1_wrapper.hdf.
+20:40:09 INFO  : Checking for hwspec changes in the project design_1_wrapper_hw_platform_0.

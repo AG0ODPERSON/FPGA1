@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Oct 25 23:05:47 2025
+# Process ID: 12220
+# Current directory: D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22764 D:\FPGA\PCIE_pro\OPT_OV_BMI_PCIE_BMIADDR\OV7251_MIPI_Prj.xpr
+# Log file: D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/vivado.log
+# Journal file: D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.xpr

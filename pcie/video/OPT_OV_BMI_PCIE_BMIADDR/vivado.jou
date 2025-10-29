@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Oct 28 14:36:11 2025
+# Process ID: 38004
+# Current directory: C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent37788 C:\Users\29508\OneDrive\Desktop\hhh\pcie\video\OPT_OV_BMI_PCIE_BMIADDR\OV7251_MIPI_Prj.xpr
+# Log file: C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/vivado.log
+# Journal file: C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+regenerate_bd_layout -routing
+synth_design -rtl -name rtl_1
+report_ip_status -name ip_status 
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:mipi_csi2_rx_subsystem:4.0 mipi_csi2_rx_subsyst_1
+endgroup
+set_property location {4 989 494} [get_bd_cells mipi_csi2_rx_subsyst_1]
+set_property screensize {178 160} [get_bd_cells mipi_csi2_rx_subsyst_1]
+set_property location {0.5 72 131} [get_bd_cells mipi_csi2_rx_subsyst_1]
+delete_bd_objs [get_bd_cells mipi_csi2_rx_subsyst_1]
+report_ip_status -name ip_status 
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:mipi_csi2_rx_subsystem:4.0 mipi_csi2_rx_subsyst_1
+endgroup
+set_property location {3 1030 101} [get_bd_cells mipi_csi2_rx_subsyst_1]
+delete_bd_objs [get_bd_cells mipi_csi2_rx_subsyst_1]
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+launch_sdk -workspace C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.sdk -hwspec C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.sdk/SOPC_wrapper.hdf
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}

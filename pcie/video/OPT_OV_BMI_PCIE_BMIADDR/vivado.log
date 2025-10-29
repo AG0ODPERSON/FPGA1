@@ -1,0 +1,123 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Oct 28 14:36:11 2025
+# Process ID: 38004
+# Current directory: C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent37788 C:\Users\29508\OneDrive\Desktop\hhh\pcie\video\OPT_OV_BMI_PCIE_BMIADDR\OV7251_MIPI_Prj.xpr
+# Log file: C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/vivado.log
+# Journal file: C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.xpr
+INFO: [Project 1-313] Project file moved from 'D:/FPGA/PCIE_pro/OPT_OV_BMI_PCIE_BMIADDR' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Program/Xilinx/Vivado/2018.3/data/ip'.
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'SOPC.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+SOPC_mipi_csi2_rx_subsyst_0_0
+
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:13 . Memory (MB): peak = 1041.270 ; gain = 128.590
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+Adding cell -- xilinx.com:ip:smartconnect:1.0 - axi_smc
+Adding cell -- xilinx.com:ip:axi_vdma:6.3 - axi_vdma_0
+Adding cell -- xilinx.com:ip:axis_subset_converter:1.1 - axis_subset_converter_0
+Adding cell -- xilinx.com:ip:mipi_csi2_rx_subsystem:4.0 - mipi_csi2_rx_subsyst_0
+Adding cell -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding cell -- xilinx.com:ip:axi_interconnect:2.1 - ps7_0_axi_periph
+Adding cell -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding cell -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding cell -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps7_0_100M
+Adding cell -- xilinx.com:ip:system_ila:1.1 - system_ila_0
+Adding cell -- xilinx.com:ip:xdma:4.1 - xdma_0
+Adding cell -- xilinx.com:ip:util_ds_buf:2.1 - util_ds_buf_0
+Adding cell -- xilinx.com:ip:axi_bram_ctrl:4.1 - axi_bram_ctrl_0
+Adding cell -- xilinx.com:ip:smartconnect:1.0 - smartconnect_0
+Adding cell -- xilinx.com:ip:ila:6.2 - ila_0
+INFO: [xilinx.com:ip:ila:6.2-6] /ila_0: Xilinx recommends using the System ILA IP in IP Integrator. The System ILA IP is functionally equivalent to an ILA and offers additional benefits in debugging interfaces both within IP Integrator and the Hardware Manager. Consult the Programming and Debug User Guide UG908 for further details.
+Adding cell -- xilinx.com:module_ref:BMI088_SPI_CTRL:1.0 - BMI088_SPI_CTRL_0
+WARNING: [BD 41-1731] Type mismatch between connected pins: /axi_bram_ctrl_0/bram_clk_a(clk) and /BMI088_SPI_CTRL_0/clk_axi(undef)
+Successfully read diagram <SOPC> from BD file <C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd>
+regenerate_bd_layout -routing
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7z015clg485-2
+Top: SOPC_wrapper
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/54bd/hdl/xdma_v4_1_vl_rfs.sv:43944]
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/54bd/hdl/xdma_v4_1_vl_rfs.sv:43945]
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ip/SOPC_xdma_0_0/xdma_v4_1/hdl/verilog/SOPC_xdma_0_0_core_top.sv:309]
+WARNING: [Synth 8-2292] literal value truncated to fit in 4 bits [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ip/SOPC_xdma_0_0/xdma_v4_1/hdl/verilog/SOPC_xdma_0_0_core_top.sv:310]
+WARNING: [Synth 8-2611] redeclaration of ansi port enb is not allowed [C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:37]
+WARNING: [Synth 8-2611] redeclaration of ansi port addrb is not allowed [C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:38]
+WARNING: [Synth 8-2611] redeclaration of ansi port BMI088_OUTPUT is not allowed [C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:39]
+WARNING: [Synth 8-2611] redeclaration of ansi port clk_axi is not allowed [C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/new/BMI088_SPI_CTRL.v:45]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_ppm_fifo with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:3285]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4451]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4452]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4453]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4454]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4455]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4456]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4457]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_calib_cntrl with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:4458]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_tx_rst_logic with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:8966]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_rst_logic with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:9480]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_tx_support_rst_logic with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:10211]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_support_rst_logic with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:10586]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_data_lane with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:12462]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_data_lane with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:12463]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22907]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22908]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22909]
+WARNING: [Synth 8-2507] parameter declaration becomes local in mipi_dphy_v4_1_2_rx_fab_top with formal parameter declaration list [c:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/ipshared/d732/hdl/mipi_dphy_v4_1_vl_rfs.v:22943]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1230.797 ; gain = 181.645
+---------------------------------------------------------------------------------
+Fatal Error. License Check failed for secure IP for feature 'mipi_csi2_rx_ctrl@2017.10'. Exiting Synthesis.
+License Check diagnostics : 
+, 
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:02:20 ; elapsed = 00:02:31 . Memory (MB): peak = 1744.789 ; gain = 695.637
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+0 Infos, 27 Warnings, 0 Critical Warnings and 1 Errors encountered.
+synth_design failed
+ERROR: [Vivado_Tcl 4-5] Elaboration failed - please see the console for details
+report_ip_status -name ip_status 
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:mipi_csi2_rx_subsystem:4.0 mipi_csi2_rx_subsyst_1
+WARNING: [IP_Flow 19-2162] IP 'SOPC_mipi_csi2_rx_subsyst_1_0' is locked:
+* IP 'SOPC_mipi_csi2_rx_subsyst_1_0' requires one or more mandatory licenses but no valid licenses were found. However license checkpoints may prevent use of this IP in some tool flows.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+endgroup
+set_property location {4 989 494} [get_bd_cells mipi_csi2_rx_subsyst_1]
+set_property screensize {178 160} [get_bd_cells mipi_csi2_rx_subsyst_1]
+set_property location {0.5 72 131} [get_bd_cells mipi_csi2_rx_subsyst_1]
+WARNING: [IP_Flow 19-4331] Invalid usage of property - Setting range property on PARAM_VALUE.C_CAL_MODE is not allowed in procedure update_gui_for_PARAM_VALUE.DPY_LINE_RATE
+delete_bd_objs [get_bd_cells mipi_csi2_rx_subsyst_1]
+report_ip_status -name ip_status 
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:mipi_csi2_rx_subsystem:4.0 mipi_csi2_rx_subsyst_1
+WARNING: [IP_Flow 19-2162] IP 'SOPC_mipi_csi2_rx_subsyst_1_1' is locked:
+* IP 'SOPC_mipi_csi2_rx_subsyst_1_1' requires one or more mandatory licenses but no valid licenses were found. However license checkpoints may prevent use of this IP in some tool flows.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+endgroup
+set_property location {3 1030 101} [get_bd_cells mipi_csi2_rx_subsyst_1]
+delete_bd_objs [get_bd_cells mipi_csi2_rx_subsyst_1]
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+INFO: [Vivado 12-4158] Exported Hardware file is out of date. Exported hardware information may be inconsistent with respect to the current state of the design. It is recommended that you re-export the design and launch SDK otherwise SDK is launched with out of date hardware system file.
+launch_sdk -workspace C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.sdk -hwspec C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.sdk/SOPC_wrapper.hdf
+INFO: [Vivado 12-393] Launching SDK...
+INFO: [Vivado 12-417] Running xsdk -workspace C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.sdk -hwspec C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.sdk/SOPC_wrapper.hdf
+INFO: [Vivado 12-3157] SDK launch initiated. Please check console for any further messages.
+open_bd_design {C:/Users/29508/OneDrive/Desktop/hhh/pcie/video/OPT_OV_BMI_PCIE_BMIADDR/OV7251_MIPI_Prj.srcs/sources_1/bd/SOPC/SOPC.bd}
+WARNING: [IP_Flow 19-4331] Invalid usage of property - Setting range property on PARAM_VALUE.C_CAL_MODE is not allowed in procedure update_gui_for_PARAM_VALUE.DPY_LINE_RATE
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 28 15:53:15 2025...

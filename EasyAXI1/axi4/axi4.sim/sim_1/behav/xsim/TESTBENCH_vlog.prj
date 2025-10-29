@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../S01E03/rtl/easyaxi_mst.v" \
+"../../../../../S01E03/rtl/easyaxi_slv.v" \
+"../../../../../S01E03/rtl/easyaxi_top.v" \
+"../../../../../S01E03/verification/tb/testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

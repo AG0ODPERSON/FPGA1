@@ -1,0 +1,1619 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Thu Oct 23 14:22:12 2025
+# Process ID: 34452
+# Current directory: C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/synth_1
+# Command line: vivado.exe -log tinyriscv_soc_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source tinyriscv_soc_top.tcl
+# Log file: C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/synth_1/tinyriscv_soc_top.vds
+# Journal file: C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source tinyriscv_soc_top.tcl -notrace
+Command: synth_design -top tinyriscv_soc_top -part xc7a35tfgg484-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 39360 
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_dm with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:60]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_dm with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:61]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_dm with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:62]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:47]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:48]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:49]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:51]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:52]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:54]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:55]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:56]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:72]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:73]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:74]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:75]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:76]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:77]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:78]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:79]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:80]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:81]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:82]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:83]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:84]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:85]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:86]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:87]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:90]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:91]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:92]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_driver with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:93]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_top with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_top.v:48]
+WARNING: [Synth 8-2507] parameter declaration becomes local in jtag_top with formal parameter declaration list [D:/FPGA/tinyriscv/rtl/debug/jtag_top.v:49]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 444.820 ; gain = 111.613
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'tinyriscv_soc_top' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/tinyriscv_soc_top.v:2]
+INFO: [Synth 8-6085] Hierarchical reference on 'regs' stops possible memory inference [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/regs.v:30]
+INFO: [Synth 8-6157] synthesizing module 'tinyriscv' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/tinyriscv.v:4]
+INFO: [Synth 8-6157] synthesizing module 'pc_reg' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/pc_reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pc_reg' (1#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/pc_reg.v:2]
+INFO: [Synth 8-6157] synthesizing module 'if_id' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/if_id.v:2]
+INFO: [Synth 8-6157] synthesizing module 'gen_pipe_dff' [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+	Parameter DW bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'gen_pipe_dff' (2#1) [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+INFO: [Synth 8-6157] synthesizing module 'gen_pipe_dff__parameterized0' [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+	Parameter DW bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'gen_pipe_dff__parameterized0' (2#1) [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'if_id' (3#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/if_id.v:2]
+INFO: [Synth 8-6157] synthesizing module 'id' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id.v:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id.v:63]
+INFO: [Synth 8-226] default block is never used [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id.v:82]
+INFO: [Synth 8-226] default block is never used [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id.v:100]
+INFO: [Synth 8-6155] done synthesizing module 'id' (4#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id.v:3]
+INFO: [Synth 8-6157] synthesizing module 'regs' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/regs.v:1]
+INFO: [Synth 8-6085] Hierarchical reference on 'regs' stops possible memory inference [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/regs.v:30]
+INFO: [Synth 8-6155] done synthesizing module 'regs' (5#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/regs.v:1]
+INFO: [Synth 8-6157] synthesizing module 'id_ex' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id_ex.v:2]
+INFO: [Synth 8-6157] synthesizing module 'gen_pipe_dff__parameterized1' [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+	Parameter DW bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'gen_pipe_dff__parameterized1' (5#1) [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+INFO: [Synth 8-6157] synthesizing module 'gen_pipe_dff__parameterized2' [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+	Parameter DW bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'gen_pipe_dff__parameterized2' (5#1) [D:/FPGA/tinyriscv/rtl/utils/gen_dff.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'id_ex' (6#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/id_ex.v:2]
+INFO: [Synth 8-6157] synthesizing module 'clint' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/clint.v:2]
+	Parameter S_INT_IDLE bound to: 4'b0001 
+	Parameter S_INT_SYNC_ASSERT bound to: 4'b0010 
+	Parameter S_INT_ASYNC_ASSERT bound to: 4'b0100 
+	Parameter S_INT_MRET bound to: 4'b1000 
+	Parameter S_CSR_IDLE bound to: 5'b00001 
+	Parameter S_CSR_MSTATUS bound to: 5'b00010 
+	Parameter S_CSR_MEPC bound to: 5'b00100 
+	Parameter S_CSR_MSTATUS_MRET bound to: 5'b01000 
+	Parameter S_CSR_MCAUSE bound to: 5'b10000 
+WARNING: [Synth 8-3848] Net raddr_o in module/entity clint does not have driver. [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/clint.v:35]
+INFO: [Synth 8-6155] done synthesizing module 'clint' (7#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/clint.v:2]
+INFO: [Synth 8-6157] synthesizing module 'csr_reg' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/csr_reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'csr_reg' (8#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/csr_reg.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ctrl' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ctrl.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ctrl' (9#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ctrl.v:4]
+INFO: [Synth 8-6157] synthesizing module 'ex' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ex.v:4]
+INFO: [Synth 8-226] default block is never used [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ex.v:237]
+INFO: [Synth 8-226] default block is never used [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ex.v:336]
+INFO: [Synth 8-6155] done synthesizing module 'ex' (10#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ex.v:4]
+INFO: [Synth 8-6157] synthesizing module 'div' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/div.v:22]
+	Parameter STATE_IDLE bound to: 4'b0001 
+	Parameter STATE_START bound to: 4'b0010 
+	Parameter STATE_CALC bound to: 4'b0100 
+	Parameter STATE_END bound to: 4'b1000 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/div.v:87]
+INFO: [Synth 8-6155] done synthesizing module 'div' (11#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/div.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'tinyriscv' (12#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/tinyriscv.v:4]
+INFO: [Synth 8-6157] synthesizing module 'rom' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rom.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'rom' (13#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rom.v:2]
+INFO: [Synth 8-6157] synthesizing module 'ram' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ram.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'ram' (14#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ram.v:2]
+INFO: [Synth 8-6157] synthesizing module 'timer' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/timer.v:2]
+	Parameter REG_CTRL bound to: 4'b0000 
+	Parameter REG_COUNT bound to: 4'b0100 
+	Parameter REG_VALUE bound to: 4'b1000 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/timer.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'timer' (15#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/timer.v:2]
+INFO: [Synth 8-6157] synthesizing module 'uart' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/uart.v:1]
+	Parameter BAUD_115200 bound to: 440 - type: integer 
+	Parameter S_IDLE bound to: 4'b0001 
+	Parameter S_START bound to: 4'b0010 
+	Parameter S_SEND_BYTE bound to: 4'b0100 
+	Parameter S_STOP bound to: 4'b1000 
+	Parameter UART_CTRL bound to: 8'b00000000 
+	Parameter UART_STATUS bound to: 8'b00000100 
+	Parameter UART_BAUD bound to: 8'b00001000 
+	Parameter UART_TXDATA bound to: 8'b00001100 
+	Parameter UART_RXDATA bound to: 8'b00010000 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/uart.v:79]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/uart.v:159]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/uart.v:278]
+INFO: [Synth 8-6155] done synthesizing module 'uart' (16#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/uart.v:1]
+INFO: [Synth 8-6157] synthesizing module 'gpio' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/gpio.v:1]
+	Parameter GPIO_CTRL bound to: 4'b0000 
+	Parameter GPIO_DATA bound to: 4'b0100 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/gpio.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'gpio' (17#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/gpio.v:1]
+INFO: [Synth 8-6157] synthesizing module 'spi' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/spi.v:2]
+	Parameter SPI_CTRL bound to: 4'b0000 
+	Parameter SPI_DATA bound to: 4'b0100 
+	Parameter SPI_STATUS bound to: 4'b1000 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/spi.v:117]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/spi.v:171]
+INFO: [Synth 8-6155] done synthesizing module 'spi' (18#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/spi.v:2]
+INFO: [Synth 8-6157] synthesizing module 'rib' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rib.v:2]
+	Parameter slave_0 bound to: 4'b0000 
+	Parameter slave_1 bound to: 4'b0001 
+	Parameter slave_2 bound to: 4'b0010 
+	Parameter slave_3 bound to: 4'b0011 
+	Parameter slave_4 bound to: 4'b0100 
+	Parameter slave_5 bound to: 4'b0101 
+	Parameter grant0 bound to: 2'b00 
+	Parameter grant1 bound to: 2'b01 
+	Parameter grant2 bound to: 2'b10 
+	Parameter grant3 bound to: 2'b11 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rib.v:141]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rib.v:181]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rib.v:221]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rib.v:261]
+INFO: [Synth 8-6155] done synthesizing module 'rib' (19#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/rib.v:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_debug' [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:44]
+	Parameter S_IDLE bound to: 14'b00000000000001 
+	Parameter S_INIT_UART_BAUD bound to: 14'b00000000000010 
+	Parameter S_CLEAR_UART_RX_OVER_FLAG bound to: 14'b00000000000100 
+	Parameter S_WAIT_BYTE bound to: 14'b00000000001000 
+	Parameter S_WAIT_BYTE2 bound to: 14'b00000000010000 
+	Parameter S_GET_BYTE bound to: 14'b00000000100000 
+	Parameter S_REC_FIRST_PACKET bound to: 14'b00000001000000 
+	Parameter S_REC_REMAIN_PACKET bound to: 14'b00000010000000 
+	Parameter S_SEND_ACK bound to: 14'b00000100000000 
+	Parameter S_SEND_NAK bound to: 14'b00001000000000 
+	Parameter S_CRC_START bound to: 14'b00010000000000 
+	Parameter S_CRC_CALC bound to: 14'b00100000000000 
+	Parameter S_CRC_END bound to: 14'b01000000000000 
+	Parameter S_WRITE_MEM bound to: 14'b10000000000000 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:108]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:220]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:236]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:256]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:269]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:288]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:306]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:324]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:342]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:360]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:379]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:404]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:423]
+INFO: [Synth 8-6155] done synthesizing module 'uart_debug' (20#1) [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:44]
+INFO: [Synth 8-6157] synthesizing module 'jtag_top' [D:/FPGA/tinyriscv/rtl/debug/jtag_top.v:20]
+	Parameter DMI_ADDR_BITS bound to: 6 - type: integer 
+	Parameter DMI_DATA_BITS bound to: 32 - type: integer 
+	Parameter DMI_OP_BITS bound to: 2 - type: integer 
+	Parameter DM_RESP_BITS bound to: 40 - type: integer 
+	Parameter DTM_REQ_BITS bound to: 40 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'jtag_driver' [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:23]
+	Parameter DMI_ADDR_BITS bound to: 6 - type: integer 
+	Parameter DMI_DATA_BITS bound to: 32 - type: integer 
+	Parameter DMI_OP_BITS bound to: 2 - type: integer 
+	Parameter IDCODE_VERSION bound to: 4'b0001 
+	Parameter IDCODE_PART_NUMBER bound to: 16'b1110001000000000 
+	Parameter IDCODE_MANUFLD bound to: 11'b10100110111 
+	Parameter DTM_VERSION bound to: 4'b0001 
+	Parameter IR_BITS bound to: 5 - type: integer 
+	Parameter DM_RESP_BITS bound to: 40 - type: integer 
+	Parameter DTM_REQ_BITS bound to: 40 - type: integer 
+	Parameter SHIFT_REG_BITS bound to: 40 - type: integer 
+	Parameter TEST_LOGIC_RESET bound to: 4'b0000 
+	Parameter RUN_TEST_IDLE bound to: 4'b0001 
+	Parameter SELECT_DR bound to: 4'b0010 
+	Parameter CAPTURE_DR bound to: 4'b0011 
+	Parameter SHIFT_DR bound to: 4'b0100 
+	Parameter EXIT1_DR bound to: 4'b0101 
+	Parameter PAUSE_DR bound to: 4'b0110 
+	Parameter EXIT2_DR bound to: 4'b0111 
+	Parameter UPDATE_DR bound to: 4'b1000 
+	Parameter SELECT_IR bound to: 4'b1001 
+	Parameter CAPTURE_IR bound to: 4'b1010 
+	Parameter SHIFT_IR bound to: 4'b1011 
+	Parameter EXIT1_IR bound to: 4'b1100 
+	Parameter PAUSE_IR bound to: 4'b1101 
+	Parameter EXIT2_IR bound to: 4'b1110 
+	Parameter UPDATE_IR bound to: 4'b1111 
+	Parameter REG_BYPASS bound to: 5'b11111 
+	Parameter REG_IDCODE bound to: 5'b00001 
+	Parameter REG_DMI bound to: 5'b10001 
+	Parameter REG_DTMCS bound to: 5'b10000 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:162]
+INFO: [Synth 8-6157] synthesizing module 'full_handshake_tx' [D:/FPGA/tinyriscv/rtl/utils/full_handshake_tx.v:23]
+	Parameter DW bound to: 40 - type: integer 
+	Parameter STATE_IDLE bound to: 3'b001 
+	Parameter STATE_ASSERT bound to: 3'b010 
+	Parameter STATE_DEASSERT bound to: 3'b100 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/utils/full_handshake_tx.v:115]
+INFO: [Synth 8-6155] done synthesizing module 'full_handshake_tx' (21#1) [D:/FPGA/tinyriscv/rtl/utils/full_handshake_tx.v:23]
+INFO: [Synth 8-6157] synthesizing module 'full_handshake_rx' [D:/FPGA/tinyriscv/rtl/utils/full_handshake_rx.v:23]
+	Parameter DW bound to: 40 - type: integer 
+	Parameter STATE_IDLE bound to: 2'b01 
+	Parameter STATE_DEASSERT bound to: 2'b10 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/utils/full_handshake_rx.v:104]
+INFO: [Synth 8-6155] done synthesizing module 'full_handshake_rx' (22#1) [D:/FPGA/tinyriscv/rtl/utils/full_handshake_rx.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'jtag_driver' (23#1) [D:/FPGA/tinyriscv/rtl/debug/jtag_driver.v:23]
+INFO: [Synth 8-6157] synthesizing module 'jtag_dm' [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:27]
+	Parameter DMI_ADDR_BITS bound to: 6 - type: integer 
+	Parameter DMI_DATA_BITS bound to: 32 - type: integer 
+	Parameter DMI_OP_BITS bound to: 2 - type: integer 
+	Parameter DM_RESP_BITS bound to: 40 - type: integer 
+	Parameter DTM_REQ_BITS bound to: 40 - type: integer 
+	Parameter SHIFT_REG_BITS bound to: 40 - type: integer 
+	Parameter DCSR bound to: 16'b0000011110110000 
+	Parameter DMSTATUS bound to: 6'b010001 
+	Parameter DMCONTROL bound to: 6'b010000 
+	Parameter HARTINFO bound to: 6'b010010 
+	Parameter ABSTRACTCS bound to: 6'b010110 
+	Parameter DATA0 bound to: 6'b000100 
+	Parameter SBCS bound to: 6'b111000 
+	Parameter SBADDRESS0 bound to: 6'b111001 
+	Parameter SBDATA0 bound to: 6'b111100 
+	Parameter COMMAND bound to: 6'b010111 
+	Parameter DPC bound to: 16'b0000011110110001 
+	Parameter OP_SUCC bound to: 2'b00 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:204]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:161]
+WARNING: [Synth 8-6014] Unused sequential element sbdata0_reg was removed.  [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:150]
+WARNING: [Synth 8-6014] Unused sequential element command_reg was removed.  [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:151]
+INFO: [Synth 8-6155] done synthesizing module 'jtag_dm' (24#1) [D:/FPGA/tinyriscv/rtl/debug/jtag_dm.v:27]
+INFO: [Synth 8-6155] done synthesizing module 'jtag_top' (25#1) [D:/FPGA/tinyriscv/rtl/debug/jtag_top.v:20]
+INFO: [Synth 8-6155] done synthesizing module 'tinyriscv_soc_top' (26#1) [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/tinyriscv_soc_top.v:2]
+WARNING: [Synth 8-3331] design rib has unconnected port clk
+WARNING: [Synth 8-3331] design rib has unconnected port rst
+WARNING: [Synth 8-3331] design rib has unconnected port m1_req_i
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[31]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[30]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[29]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[28]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[27]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[26]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[25]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[24]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[23]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[22]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[21]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[20]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[19]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[18]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[17]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[16]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[15]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[14]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[13]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[12]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[11]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[10]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[9]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[8]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[7]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[6]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[5]
+WARNING: [Synth 8-3331] design spi has unconnected port addr_i[4]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[31]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[30]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[29]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[28]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[27]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[26]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[25]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[24]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[23]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[22]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[21]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[20]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[19]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[18]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[17]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[16]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[15]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[14]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[13]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[12]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[11]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[10]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[9]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[8]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[7]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[6]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[5]
+WARNING: [Synth 8-3331] design gpio has unconnected port addr_i[4]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[31]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[30]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[29]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[28]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[27]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[26]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[25]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[24]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[23]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[22]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[21]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[20]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[19]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[18]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[17]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[16]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[15]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[14]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[13]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[12]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[11]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[10]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[9]
+WARNING: [Synth 8-3331] design uart has unconnected port addr_i[8]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[31]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[30]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[29]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[28]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[27]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[26]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[25]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[24]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[23]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[22]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[21]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[20]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[19]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[18]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[17]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[16]
+WARNING: [Synth 8-3331] design timer has unconnected port addr_i[15]
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 532.746 ; gain = 199.539
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 532.746 ; gain = 199.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 532.746 ; gain = 199.539
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1/new/tinyriscv.xdc]
+Finished Parsing XDC File [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1/new/tinyriscv.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/constrs_1/new/tinyriscv.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/tinyriscv_soc_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/tinyriscv_soc_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 899.020 ; gain = 0.000
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 899.125 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 899.125 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 899.125 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 899.230 ; gain = 566.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 899.230 ; gain = 566.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 899.230 ; gain = 566.023
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5544] ROM "op2_jump_o" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_we_o" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_we_o" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_we_o" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'csr_state_reg' in module 'clint'
+INFO: [Synth 8-5545] ROM "int_state" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "cause" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5546] ROM "waddr_o" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "we_o" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "int_assert_o" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mtvec" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mtvec" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mcause" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mcause" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mepc" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mepc" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mie" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mie" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mstatus" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mstatus" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mscratch" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "mscratch" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "mem_we" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "div_start" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 4 [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/ex.v:123]
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'div'
+INFO: [Synth 8-5545] ROM "ready_o" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "div_result" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "dividend_r" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "divisor_r" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "op_r" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5545] ROM "state" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "timer_value" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "uart_ctrl" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "uart_baud" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "cycle_cnt" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "tx_reg" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "tx_reg" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "bit_cnt" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "tx_data_ready" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "rx_start" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "rx_data" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio_ctrl" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio_data" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio_data" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio_data" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "spi_clk_edge_level" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "spi_clk" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "spi_ctrl" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "spi_data" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [D:/FPGA/tinyriscv/rtl/debug/uart_debug.v:171]
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_debug'
+INFO: [Synth 8-5546] ROM "rx_data_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[16]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[17]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[18]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[19]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[20]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[21]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[22]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[23]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[24]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[25]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[26]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[27]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[28]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[29]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[30]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[31]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[32]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[33]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[34]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[35]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[36]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[37]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[38]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[39]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[40]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[41]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[42]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[43]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[44]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[45]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[46]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[47]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[48]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[49]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[50]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[51]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[52]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[53]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[54]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[55]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[56]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[57]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[58]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[59]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[60]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[61]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[62]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[63]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[64]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[65]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[66]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[67]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[68]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[69]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[70]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[71]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[72]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[73]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[74]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[75]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[76]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[77]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[78]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[79]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rx_data_reg[80]" won't be mapped to RAM because it is too sparse
+INFO: [Common 17-14] Message 'Synth 8-5546' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-5545] ROM "mem_addr_o" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "crc_byte_index" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'full_handshake_tx'
+INFO: [Synth 8-5544] ROM "state_next" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state_next" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state_next" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'full_handshake_rx'
+INFO: [Synth 8-5544] ROM "state_next" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state_next" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'jtag_state_reg' in module 'jtag_driver'
+INFO: [Synth 8-5544] ROM "ir_reg" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ir_reg" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "shift_reg0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "shift_reg" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "jtag_state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio1" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio1" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+              S_CSR_IDLE |                            00001 |                            00001
+              S_CSR_MEPC |                            00100 |                            00100
+           S_CSR_MSTATUS |                            00010 |                            00010
+            S_CSR_MCAUSE |                            10000 |                            10000
+      S_CSR_MSTATUS_MRET |                            01000 |                            01000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'csr_state_reg' in module 'clint'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+              STATE_IDLE |                             0001 |                             0001
+             STATE_START |                             0010 |                             0010
+              STATE_CALC |                             0100 |                             0100
+               STATE_END |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'state_reg' in module 'div'
+WARNING: [Synth 8-327] inferring latch for variable 'data_o_reg' [C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.srcs/sources_1/new/spi.v:191]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                  S_IDLE |                   00000000000001 |                   00000000000001
+        S_INIT_UART_BAUD |                   00000000000010 |                   00000000000010
+      S_REC_FIRST_PACKET |                   00000001000000 |                   00000001000000
+S_CLEAR_UART_RX_OVER_FLAG |                   00000000000100 |                   00000000000100
+             S_WAIT_BYTE |                   00000000001000 |                   00000000001000
+            S_WAIT_BYTE2 |                   00000000010000 |                   00000000010000
+              S_GET_BYTE |                   00000000100000 |                   00000000100000
+             S_CRC_START |                   00010000000000 |                   00010000000000
+              S_CRC_CALC |                   00100000000000 |                   00100000000000
+               S_CRC_END |                   01000000000000 |                   01000000000000
+             S_WRITE_MEM |                   10000000000000 |                   10000000000000
+              S_SEND_ACK |                   00000100000000 |                   00000100000000
+              S_SEND_NAK |                   00001000000000 |                   00001000000000
+     S_REC_REMAIN_PACKET |                   00000010000000 |                   00000010000000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'state_reg' in module 'uart_debug'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+              STATE_IDLE |                              001 |                              001
+            STATE_ASSERT |                              010 |                              010
+          STATE_DEASSERT |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'state_reg' in module 'full_handshake_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+              STATE_IDLE |                               01 |                               01
+          STATE_DEASSERT |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'state_reg' in module 'full_handshake_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+        TEST_LOGIC_RESET |                 0000000000000001 |                             0000
+           RUN_TEST_IDLE |                 0000000000000010 |                             0001
+               SELECT_DR |                 0000000000000100 |                             0010
+               SELECT_IR |                 0000000000001000 |                             1001
+              CAPTURE_IR |                 0000000000010000 |                             1010
+                SHIFT_IR |                 0000000000100000 |                             1011
+                EXIT1_IR |                 0000000001000000 |                             1100
+                PAUSE_IR |                 0000000010000000 |                             1101
+                EXIT2_IR |                 0000000100000000 |                             1110
+               UPDATE_IR |                 0000001000000000 |                             1111
+              CAPTURE_DR |                 0000010000000000 |                             0011
+                SHIFT_DR |                 0000100000000000 |                             0100
+                EXIT1_DR |                 0001000000000000 |                             0101
+                PAUSE_DR |                 0010000000000000 |                             0110
+                EXIT2_DR |                 0100000000000000 |                             0111
+               UPDATE_DR |                 1000000000000000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'jtag_state_reg' using encoding 'one-hot' in module 'jtag_driver'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 899.230 ; gain = 566.023
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+-----------------------+------------+----------+
+|      |RTL Partition          |Replication |Instances |
++------+-----------------------+------------+----------+
+|1     |tinyriscv_soc_top__GB0 |           1|     34923|
+|2     |tinyriscv_soc_top__GB1 |           1|     29552|
++------+-----------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     64 Bit       Adders := 1     
+	   2 Input     32 Bit       Adders := 16    
+	   3 Input     32 Bit       Adders := 2     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 7     
+	   2 Input      5 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 4     
+	   2 Input      2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input     16 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               40 Bit    Registers := 7     
+	               32 Bit    Registers := 91    
+	               16 Bit    Registers := 3     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 142   
+	                5 Bit    Registers := 5     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 49    
++---Muxes : 
+	   4 Input     40 Bit        Muxes := 4     
+	   3 Input     40 Bit        Muxes := 3     
+	   2 Input     40 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 235   
+	   8 Input     32 Bit        Muxes := 3     
+	  13 Input     32 Bit        Muxes := 1     
+	   6 Input     32 Bit        Muxes := 3     
+	  33 Input     32 Bit        Muxes := 1     
+	   5 Input     32 Bit        Muxes := 11    
+	   3 Input     32 Bit        Muxes := 6     
+	   9 Input     32 Bit        Muxes := 2     
+	   4 Input     32 Bit        Muxes := 25    
+	  11 Input     32 Bit        Muxes := 3     
+	   7 Input     32 Bit        Muxes := 27    
+	  15 Input     32 Bit        Muxes := 2     
+	   2 Input     31 Bit        Muxes := 1     
+	   2 Input     28 Bit        Muxes := 24    
+	   7 Input     28 Bit        Muxes := 24    
+	   4 Input     28 Bit        Muxes := 6     
+	   2 Input     16 Bit        Muxes := 21    
+	  16 Input     16 Bit        Muxes := 1     
+	  15 Input     16 Bit        Muxes := 1     
+	   3 Input     16 Bit        Muxes := 1     
+	  15 Input     14 Bit        Muxes := 1     
+	   2 Input     14 Bit        Muxes := 2     
+	  13 Input     12 Bit        Muxes := 1     
+	   3 Input     12 Bit        Muxes := 1     
+	   5 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+	   2 Input     11 Bit        Muxes := 1     
+	   5 Input     10 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 3     
+	   4 Input      8 Bit        Muxes := 6     
+	   3 Input      8 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 20    
+	   3 Input      5 Bit        Muxes := 2     
+	  13 Input      5 Bit        Muxes := 1     
+	   6 Input      5 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 8     
+	   3 Input      4 Bit        Muxes := 3     
+	   9 Input      4 Bit        Muxes := 2     
+	   5 Input      4 Bit        Muxes := 2     
+	  13 Input      3 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 10    
+	  11 Input      3 Bit        Muxes := 1     
+	   4 Input      3 Bit        Muxes := 2     
+	   8 Input      3 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 1     
+	   3 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 11    
+	   3 Input      2 Bit        Muxes := 3     
+	  11 Input      2 Bit        Muxes := 2     
+	   5 Input      2 Bit        Muxes := 2     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 263   
+	   3 Input      1 Bit        Muxes := 27    
+	  13 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 174   
+	   6 Input      1 Bit        Muxes := 3     
+	   5 Input      1 Bit        Muxes := 19    
+	   7 Input      1 Bit        Muxes := 43    
+	   8 Input      1 Bit        Muxes := 8     
+	  11 Input      1 Bit        Muxes := 4     
+	  10 Input      1 Bit        Muxes := 1     
+	  15 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module tinyriscv_soc_top 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 2     
+Module pc_reg 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 2     
+Module gen_pipe_dff__11 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+Module id 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 17    
+	   8 Input     32 Bit        Muxes := 2     
+	  13 Input     32 Bit        Muxes := 1     
+	   6 Input     32 Bit        Muxes := 1     
+	  13 Input     12 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 14    
+	   3 Input      5 Bit        Muxes := 2     
+	  13 Input      5 Bit        Muxes := 1     
+	  13 Input      3 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 4     
+	   3 Input      1 Bit        Muxes := 1     
+	  13 Input      1 Bit        Muxes := 2     
+Module regs 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 32    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 110   
+	  33 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__1 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__2 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__parameterized1__1 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module gen_pipe_dff__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	                5 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      5 Bit        Muxes := 1     
+Module gen_pipe_dff__3 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__4 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module gen_pipe_dff__5 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__6 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__7 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__8 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__9 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module gen_pipe_dff__10 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module clint 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 5     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 4     
+	   5 Input     32 Bit        Muxes := 1     
+	   3 Input     32 Bit        Muxes := 1     
+	   5 Input     10 Bit        Muxes := 1     
+	   6 Input      5 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 2     
+	   3 Input      4 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   3 Input      1 Bit        Muxes := 2     
+	   6 Input      1 Bit        Muxes := 2     
+	   5 Input      1 Bit        Muxes := 1     
+Module csr_reg 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+	   9 Input     32 Bit        Muxes := 2     
+	   9 Input      4 Bit        Muxes := 2     
+	   7 Input      1 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 6     
+	   8 Input      1 Bit        Muxes := 6     
+Module ctrl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      2 Bit        Muxes := 2     
+Module ex 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     64 Bit       Adders := 1     
+	   2 Input     32 Bit       Adders := 4     
+	   3 Input     32 Bit       Adders := 1     
+	   2 Input      2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 24    
+	   4 Input     32 Bit        Muxes := 8     
+	  11 Input     32 Bit        Muxes := 3     
+	   6 Input     32 Bit        Muxes := 2     
+	   3 Input     32 Bit        Muxes := 2     
+	   7 Input     32 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 1     
+	   4 Input      8 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 3     
+	  11 Input      3 Bit        Muxes := 1     
+	  11 Input      2 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 4     
+	   4 Input      1 Bit        Muxes := 1     
+	  11 Input      1 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 1     
+Module div 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 4     
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 7     
+	                5 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 9     
+	   5 Input     32 Bit        Muxes := 7     
+	   2 Input     31 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 1     
+	   5 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 9     
+	   5 Input      1 Bit        Muxes := 13    
+Module tinyriscv 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module full_handshake_tx 
+Detailed RTL Component Info : 
++---Registers : 
+	               40 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   4 Input     40 Bit        Muxes := 1     
+	   4 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 5     
+Module full_handshake_rx 
+Detailed RTL Component Info : 
++---Registers : 
+	               40 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   3 Input     40 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 2     
+	   3 Input      1 Bit        Muxes := 4     
+Module jtag_driver 
+Detailed RTL Component Info : 
++---Registers : 
+	               40 Bit    Registers := 3     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     40 Bit        Muxes := 1     
+	   4 Input     40 Bit        Muxes := 2     
+	   3 Input     40 Bit        Muxes := 1     
+	  16 Input     16 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 16    
+	   5 Input      2 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 8     
+	   4 Input      1 Bit        Muxes := 1     
+	   3 Input      1 Bit        Muxes := 2     
+Module full_handshake_tx__1 
+Detailed RTL Component Info : 
++---Registers : 
+	               40 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   4 Input     40 Bit        Muxes := 1     
+	   4 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 5     
+Module full_handshake_rx__1 
+Detailed RTL Component Info : 
++---Registers : 
+	               40 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   3 Input     40 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 2     
+	   3 Input      1 Bit        Muxes := 4     
+Module jtag_dm 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 12    
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 4     
+	   2 Input     32 Bit        Muxes := 7     
+	   7 Input     32 Bit        Muxes := 2     
+	   8 Input     32 Bit        Muxes := 1     
+	   3 Input     12 Bit        Muxes := 1     
+	   5 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+	   8 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 17    
+	   7 Input      1 Bit        Muxes := 13    
+	   4 Input      1 Bit        Muxes := 15    
+	   8 Input      1 Bit        Muxes := 2     
+	  10 Input      1 Bit        Muxes := 1     
+	  11 Input      1 Bit        Muxes := 1     
+Module uart_debug 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 3     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 7     
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input     16 Bit         XORs := 2     
++---Registers : 
+	               32 Bit    Registers := 5     
+	               16 Bit    Registers := 2     
+	                8 Bit    Registers := 138   
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	  15 Input     32 Bit        Muxes := 2     
+	   4 Input     32 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 3     
+	  15 Input     16 Bit        Muxes := 1     
+	   3 Input     16 Bit        Muxes := 1     
+	  15 Input     14 Bit        Muxes := 1     
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input     11 Bit        Muxes := 1     
+	   4 Input      8 Bit        Muxes := 5     
+	   3 Input      8 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 1     
+	   3 Input      4 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 136   
+	   4 Input      1 Bit        Muxes := 135   
+	  15 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 4     
+Module rib 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 10    
+	   2 Input     32 Bit        Muxes := 28    
+	   7 Input     32 Bit        Muxes := 24    
+	   2 Input     28 Bit        Muxes := 24    
+	   7 Input     28 Bit        Muxes := 24    
+	   4 Input     28 Bit        Muxes := 6     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 26    
+	   7 Input      1 Bit        Muxes := 24    
+	   4 Input      1 Bit        Muxes := 6     
+Module spi 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 3     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 12    
+	   3 Input      1 Bit        Muxes := 5     
+	   4 Input      1 Bit        Muxes := 1     
+Module gpio 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 4     
+	   3 Input     32 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 4     
+	   3 Input      1 Bit        Muxes := 2     
+Module uart 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 4     
+	               16 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                4 Bit    Registers := 3     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 7     
+	   5 Input     32 Bit        Muxes := 3     
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   5 Input      4 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 27    
+	   5 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 4     
+Module timer 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+	   3 Input     32 Bit        Muxes := 2     
+	   3 Input      3 Bit        Muxes := 1     
+	   3 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+Module ram 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module rom 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+DSP Report: Generating DSP mul_temp, operation Mode is: A*B.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: Generating DSP mul_temp, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: Generating DSP mul_temp, operation Mode is: A*B.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: Generating DSP mul_temp, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+DSP Report: operator mul_temp is absorbed into DSP mul_temp.
+INFO: [Synth 8-5545] ROM "state" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "ready_o" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "div_result" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "dividend_r" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "divisor_r" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "mem_addr_o" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5544] ROM "gpio_data" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio_data" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "gpio_data" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "rx_start" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "rx_data" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[2]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[31]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[4]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[5]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[5]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[6]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[6]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[7]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[7]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[8]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[8]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[9]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[9]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[10]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[10]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[11]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[11]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[12]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[12]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[13]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[13]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[14]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[14]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[15]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[15]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[16]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[16]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[17]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[17]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[18]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[18]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[19]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[19]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[20]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[20]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[21]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[21]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[22]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[22]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[23]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[23]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[24]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[24]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[25]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[25]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[26]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[26]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[27]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[27]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[28]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[28]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[29]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/cause_reg[29]' (FDRE) to 'i_0/u_tinyriscv/u_clint/cause_reg[30]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/\u_tinyriscv/u_clint/cause_reg[30] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/\u_tinyriscv/u_div/count_reg[31] )
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[11]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[12]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[13]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[14]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[15]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[16]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[17]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[18]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[19]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[20]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[21]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[22]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[23]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[24]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[25]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[26]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[27]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[28]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[29]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[30]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[31]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[10]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[9]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[8]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[7]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[5]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[4]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_clint/waddr_o_reg[3]' (FDR) to 'i_0/u_tinyriscv/u_clint/waddr_o_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/\u_tinyriscv/u_clint/waddr_o_reg[2] )
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[20]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[21]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[21]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[22]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[22]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[23]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[23]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[24]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[24]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[25]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[25]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[26]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[26]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[27]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[27]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[28]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[28]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[29]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[29]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[30]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[30]' (FD) to 'i_0/u_tinyriscv/u_id_ex/op2_jump_ff/qout_r_reg[31]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[6]' (FD) to 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[1]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[7]' (FD) to 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[1]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[5]' (FD) to 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[1]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[4]' (FD) to 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[1]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[3]' (FD) to 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[1]'
+INFO: [Synth 8-3886] merging instance 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[2]' (FD) to 'i_0/u_tinyriscv/u_if_id/int_ff/qout_r_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_0/\u_tinyriscv/u_if_id/int_ff/qout_r_reg[1] )
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[17]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[17]' (FDPE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[16]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[23]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[23]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[19]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[19]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[19]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[21]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[16]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[16]' (FDPE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[22]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[22]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[22]' (FDPE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[7]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[21]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[21]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[20]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[20]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[20]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[18]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[18]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[18]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[15]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[15]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[15]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[13]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[13]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[13]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[12]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[12]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[12]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[6]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[11]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[11]' (FDPE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[10]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[6]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[6]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[3]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[3]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[3]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/dmstatus_reg[5]'
+INFO: [Synth 8-3886] merging instance 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[10]' (FDCE) to 'i_1/u_jtag_top/u_jtag_dm/hartinfo_reg[0]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (i_1/\u_jtag_top/u_jtag_dm/dmstatus_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\u_jtag_top/u_jtag_dm/dmstatus_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\u_jtag_top/u_jtag_dm/tx/req_data_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\u_jtag_top/u_jtag_dm/dcsr_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/u_uart_debug/\need_to_rec_bytes_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\uart_0/uart_rx_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_1/\uart_0/uart_status_reg[31] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:40 . Memory (MB): peak = 976.223 ; gain = 643.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++------------------+----------------+-----------+----------------------+-------------------+
+|Module Name       | RTL Object     | Inference | Size (Depth x Width) | Primitives        | 
++------------------+----------------+-----------+----------------------+-------------------+
+|tinyriscv_soc_top | u_ram/_ram_reg | Implied   | 4 K x 32             | RAM256X1S x 512   | 
+|tinyriscv_soc_top | u_rom/_rom_reg | Implied   | 4 K x 32             | RAM256X1S x 512   | 
++------------------+----------------+-----------+----------------------+-------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping  Report (see note below)
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ex          | A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ex          | (PCIN>>17)+A*B | 16     | 16     | -      | -      | 30     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ex          | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ex          | (PCIN>>17)+A*B | 18     | 16     | -      | -      | 47     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+-----------------------+------------+----------+
+|      |RTL Partition          |Replication |Instances |
++------+-----------------------+------------+----------+
+|1     |tinyriscv_soc_top__GB0 |           1|     24376|
+|2     |tinyriscv_soc_top__GB1 |           1|     14582|
++------+-----------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:47 . Memory (MB): peak = 976.223 ; gain = 643.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:54 ; elapsed = 00:01:01 . Memory (MB): peak = 1111.289 ; gain = 778.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++------------------+----------------+-----------+----------------------+-------------------+
+|Module Name       | RTL Object     | Inference | Size (Depth x Width) | Primitives        | 
++------------------+----------------+-----------+----------------------+-------------------+
+|tinyriscv_soc_top | u_ram/_ram_reg | Implied   | 4 K x 32             | RAM256X1S x 512   | 
+|tinyriscv_soc_top | u_rom/_rom_reg | Implied   | 4 K x 32             | RAM256X1S x 512   | 
++------------------+----------------+-----------+----------------------+-------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+-----------------------+------------+----------+
+|      |RTL Partition          |Replication |Instances |
++------+-----------------------+------------+----------+
+|1     |tinyriscv_soc_top__GB0 |           1|     24315|
+|2     |tinyriscv_soc_top__GB1 |           1|     14582|
++------+-----------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:59 ; elapsed = 00:01:06 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:00 ; elapsed = 00:01:07 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:00 ; elapsed = 00:01:07 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:01 ; elapsed = 00:01:08 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:01 ; elapsed = 00:01:09 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:01 ; elapsed = 00:01:09 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:01 ; elapsed = 00:01:09 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     2|
+|2     |CARRY4    |   223|
+|3     |DSP48E1   |     4|
+|4     |LUT1      |   305|
+|5     |LUT2      |   942|
+|6     |LUT3      |   635|
+|7     |LUT4      |   882|
+|8     |LUT5      |  1660|
+|9     |LUT6      |  6034|
+|10    |MUXF7     |   823|
+|11    |MUXF8     |   299|
+|12    |RAM256X1S |  1024|
+|13    |FDCE      |   577|
+|14    |FDPE      |    11|
+|15    |FDRE      |  3614|
+|16    |FDSE      |    21|
+|17    |IBUF      |     8|
+|18    |IOBUF     |     2|
+|19    |OBUF      |     8|
++------+----------+------+
+
+Report Instance Areas: 
++------+--------------------+--------------------------------+------+
+|      |Instance            |Module                          |Cells |
++------+--------------------+--------------------------------+------+
+|1     |top                 |                                | 17074|
+|2     |  gpio_0            |gpio                            |   100|
+|3     |  spi_0             |spi                             |   141|
+|4     |  u_jtag_top        |jtag_top                        |  2401|
+|5     |    u_jtag_dm       |jtag_dm                         |  2003|
+|6     |      rx            |full_handshake_rx_11            |   446|
+|7     |      tx            |full_handshake_tx_12            |    81|
+|8     |    u_jtag_driver   |jtag_driver                     |   398|
+|9     |      rx            |full_handshake_rx               |    88|
+|10    |      tx            |full_handshake_tx               |    96|
+|11    |  u_ram             |ram                             |   705|
+|12    |  u_rom             |rom                             |   704|
+|13    |  u_timer           |timer                           |   175|
+|14    |  u_tinyriscv       |tinyriscv                       |  8689|
+|15    |    u_clint         |clint                           |   336|
+|16    |    u_csr_reg       |csr_reg                         |   275|
+|17    |    u_div           |div                             |  2665|
+|18    |    u_ex            |ex                              |   167|
+|19    |    u_id_ex         |id_ex                           |  2123|
+|20    |      csr_rdata_ff  |gen_pipe_dff_1                  |    32|
+|21    |      csr_waddr_ff  |gen_pipe_dff_2                  |     5|
+|22    |      csr_we_ff     |gen_pipe_dff__parameterized1    |     1|
+|23    |      inst_ff       |gen_pipe_dff_3                  |  1177|
+|24    |      op1_ff        |gen_pipe_dff_4                  |   289|
+|25    |      op1_jump_ff   |gen_pipe_dff_5                  |    71|
+|26    |      op2_ff        |gen_pipe_dff_6                  |    99|
+|27    |      op2_jump_ff   |gen_pipe_dff_7                  |    22|
+|28    |      reg1_rdata_ff |gen_pipe_dff_8                  |   226|
+|29    |      reg2_rdata_ff |gen_pipe_dff_9                  |   195|
+|30    |      reg_waddr_ff  |gen_pipe_dff__parameterized2    |     5|
+|31    |      reg_we_ff     |gen_pipe_dff__parameterized1_10 |     1|
+|32    |    u_if_id         |if_id                           |   649|
+|33    |      inst_addr_ff  |gen_pipe_dff                    |    63|
+|34    |      inst_ff       |gen_pipe_dff_0                  |   584|
+|35    |      int_ff        |gen_pipe_dff__parameterized0    |     2|
+|36    |    u_pc_reg        |pc_reg                          |   125|
+|37    |    u_regs          |regs                            |  2331|
+|38    |  u_uart_debug      |uart_debug                      |  3862|
+|39    |  uart_0            |uart                            |   273|
++------+--------------------+--------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:01 ; elapsed = 00:01:09 . Memory (MB): peak = 1154.492 ; gain = 821.285
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:55 ; elapsed = 00:01:04 . Memory (MB): peak = 1154.492 ; gain = 454.801
+Synthesis Optimization Complete : Time (s): cpu = 00:01:01 ; elapsed = 00:01:09 . Memory (MB): peak = 1154.492 ; gain = 821.285
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 2375 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1154.492 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1026 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  RAM256X1S => RAM256X1S (MUXF7, MUXF7, MUXF8, RAMS64E, RAMS64E, RAMS64E, RAMS64E): 1024 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+409 Infos, 137 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:04 ; elapsed = 00:01:13 . Memory (MB): peak = 1154.492 ; gain = 834.336
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1154.492 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/29508/OneDrive/Desktop/tinyriscv/tinyriscv.runs/synth_1/tinyriscv_soc_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file tinyriscv_soc_top_utilization_synth.rpt -pb tinyriscv_soc_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 23 14:23:30 2025...
